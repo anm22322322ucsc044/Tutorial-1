@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Products seller</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    cursor: pointer;
+    background-image: url('https://thumbs.dreamstime.com/b/bountiful-selection-fresh-dairy-products-juices-fruits-vegetables-arranged-rustic-wooden-surface-representing-healthy-384146339.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+nav {
+    background: #bea3e0;
+    padding: 10px 0;
+}
+nav ul {
+    margin: 0;
+    padding: 0 30px;
+}
+nav li {
+    display: inline;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+nav a:hover {
+    background: #0056b3;
+}
+div {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 8px;
+}
+h2 {
+    color: #007bff;
+    margin-top: 0;
+}
+details {
+    margin-bottom: 12px;
+    background: #f1f3f6;
+    border-radius: 6px;
+    padding: 10px;
+    border: 1px solid #e2e6ea;
+}
+summary {
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+}
+li {
+    margin-bottom: 6px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+button {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:hover {
+    background: #218838;
+}
+@media (max-width: 600px) {
+    div {
+        padding: 12px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        padding: 0 10px;
+    }
+}
+</style>
+</head>
+<body>
+    <div>
+    <nav><ul style="list-style-type:none; display:flex; gap:20px; text-align: justify;">
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#order">Order</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+    </ul>
+    </nav>
+    </div>
+    <div id="about">
+        <h2>About Us</h2>
+        <p>Welcome to Daily Products, your one-stop shop for all your daily essentials. We are committed to providing high-quality products at affordable prices.</p>
+    </div>
+    <div id="products">
+        <h2>Our Products</h2>
+        <ol>
+           <details>
+            <summary>Milk</summary>
+             <ol>
+                <li>Full Cream Milk</li>
+                <li>Toned Milk</li>
+                <li>Skimmed Milk</li>
+                <li>Flavored Milk</li>
+                <li>Organic Milk</li>
+            </ol>
+           </details>
+            <details>
+            <summary>Butter</summary>
+            <ol>
+                <li>Salted Butter</li>
+                <li>Unsalted Butter</li>
+                <li>Whipped Butter</li>
+                <li>Flavored Butter</li>
+                <li>Organic Butter</li>
+            </ol>
+            </details>
+            <details>
+            <summary>Bread</summary>
+            <ol>
+                <li>Whole Wheat Bread</li>
+                <li>Multigrain Bread</li>
+                <li>White Bread</li>
+            </ol>
+            </details>
+            <details>
+            <summary>Cheese</summary>
+            <ol>
+                <li>Cheddar Cheese</li>
+                <li>Swiss Cheese</li>
+                <li>Brie Cheese</li>
+                <li>Blue Cheese</li>
+            </ol>
+            </details>
+            <details>
+            <summary>Paneer</summary>
+            <ol>
+                <li>Fresh Paneer</li>
+                <li>Unsalted Paneer</li>
+                <li>Salted Paneer</li>
+            </ol>
+            </details>
+            <details>
+            <summary>Eggs</summary>
+            <ol>
+                <li>White Eggs</li>
+                <li>Brown Eggs</li>
+                <li>Organic Eggs</li>
+            </ol>
+            </details>
+            <details>
+            <summary>Fruits</summary>
+            <ol>
+                <li>Apples</li>
+                <li>Bananas</li>
+                <li>Oranges</li>
+                <li>Grapes</li>
+                <li>Berries</li>
+            </ol>
+            </details>
+        </ol>
+    </div>
+    <div id="order">
+        <h2> Orders</h2>
+        <button onclick="window.location.href='order.html'">Click here</button>
+    </div>
+    <div id="contact">
+        <h2>Contact Us</h2>
+        <p>Email:dailyproducts@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Address: 123, Market Street, Peelamedu, Coimbatore</p>
+</body>
+</html>

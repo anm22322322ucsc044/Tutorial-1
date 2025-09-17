@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #7790a8;
+        margin: 0;
+        padding: 0;
+         background-image: url('https://static.vecteezy.com/system/resources/previews/035/635/169/non_2x/hand-holding-smartphone-with-shopping-app-grocery-delivery-internet-order-online-supermaket-interior-store-inside-drinks-food-fruits-dairy-products-illustration-in-flat-style-vector.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    }
+    h2 {
+        text-align: center;
+        color: #333;
+        margin-top: 40px;
+    }
+    .order-form {
+        background: #fff;
+        max-width: 400px;
+        margin: 40px auto;
+        padding: 30px 25px;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .order-form input,
+    .order-form textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1em;
+        box-sizing: border-box;
+        transition: border-color 0.2s;
+    }
+    .order-form input:focus,
+    .order-form textarea:focus {
+        border-color: #007bff;
+        outline: none;
+    }
+    .order-form button[type="submit"] {
+        background: #1c6d11;
+        color: #fff;
+        border: none;
+        padding: 10px 0;
+        border-radius: 5px;
+        font-size: 1em;
+        cursor: pointer;
+    }
+    .order-form button[type="submit"]:hover {
+        background: #148b38;
+    }
+    .order-form button[type="reset"] {
+        background: #f44336;
+        color: #fff;
+        border: none;
+        padding: 10px 0;
+        border-radius: 5px;
+        font-size: 1em;
+        cursor: pointer;
+        margin-top: 5px;
+        transition: background 0.2s;
+    }
+    .order-form button[type="reset"]:hover {
+        background: #c62828;
+    }
+</style>
+</head>
+<body style="text-align: justify;">
+     <h2>Place Your Order</h2>
+            <form class="order-form">
+                <input type="text" name="name" placeholder="Your Name" required><br><br>
+                <input type="text" name="address" placeholder="Delivery Address" required><br><br>
+                <input type="tel" name="phone" placeholder="Phone Number" required pattern="[6-9][0-9]{9}"><br><br>
+                <textarea name="order-details" rows="5" placeholder="Products & Quantity" required></textarea><br><br>
+                <button type="submit" onclick="alert('Order placed successfully!!! Thank You For Your Order!! Have a Good Day >_<')">Submit Order</button>
+                <button type="reset">cancel</button>
+            </form>
+</body>
+</html>
